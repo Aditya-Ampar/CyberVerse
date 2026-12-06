@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools >= 84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Clanker"
+version = "0.0.1"
+
+dependencies = ["pytest"]
+
+requires-python = ">= 3.14"
+
+description = "A Game full of Clankers. You are one too Clanka!!"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.pyright]
+include = ["src", "tests"]
+typeCheckingMode = "strict"
+extraPaths = ["src"]
